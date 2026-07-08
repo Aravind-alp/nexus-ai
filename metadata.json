@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI",
+  "description": "Intelligent Automation Platform for Data-Driven Decision Making. Analyze business data, discover insights, automate reports, query with AI, and forecast trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
