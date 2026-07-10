@@ -31,10 +31,10 @@ const ai = {};
 // Helper to call Gemini API with automatic model fallback and retry options for high demand
 async function generateContentWithFallback(aiParam: any, params: any, retries = 3, delay = 200): Promise<any> {
   const aiClient = getAiClient();
-  const originalModel = params.model || "gemini-3.5-flash";
+  const originalModel = params.model || "gemini-3.1-flash-lite";
   const modelsToTry = [originalModel];
   
-  if (originalModel === "gemini-3.5-flash") {
+  if (originalModel === "gemini-3.1-flash-lite") {
     modelsToTry.push("gemini-3.1-flash-lite");
   }
 
@@ -207,7 +207,7 @@ export const gemini = {
 
     try {
       const response = await generateContentWithFallback(ai, {
-        model: "gemini-3.5-flash",
+        model: "gemini-3.1-flash-lite",
         contents: prompt,
         config: {
           responseMimeType: "application/json",
@@ -327,7 +327,7 @@ export const gemini = {
 
     try {
       const response = await generateContentWithFallback(ai, {
-        model: "gemini-3.5-flash",
+        model: "gemini-3.1-flash-lite",
         contents: prompt,
         config: {
           responseMimeType: "application/json",
@@ -375,7 +375,7 @@ export const gemini = {
 
     try {
       const response = await generateContentWithFallback(ai, {
-        model: "gemini-3.5-flash",
+        model: "gemini-3.1-flash-lite",
         contents: prompt,
         config: {
           responseMimeType: "application/json",
@@ -473,7 +473,7 @@ export const gemini = {
 
     try {
       const response = await generateContentWithFallback(ai, {
-        model: "gemini-3.5-flash",
+        model: "gemini-3.1-flash-lite",
         contents: prompt,
         config: {
           responseMimeType: "application/json",
@@ -530,7 +530,7 @@ export const gemini = {
 
     try {
       const response = await generateContentWithFallback(ai, {
-        model: "gemini-3.5-flash",
+        model: "gemini-3.1-flash-lite",
         contents: prompt,
         config: {
           responseMimeType: "application/json",
@@ -584,7 +584,7 @@ export const gemini = {
 
     try {
       const response = await generateContentWithFallback(ai, {
-        model: "gemini-3.5-flash",
+        model: "gemini-3.1-flash-lite",
         contents: prompt,
         config: {
           responseMimeType: "application/json",
@@ -645,7 +645,7 @@ export const gemini = {
 
     try {
       const response = await generateContentWithFallback(ai, {
-        model: "gemini-3.5-flash",
+        model: "gemini-3.1-flash-lite",
         contents: prompt,
         config: {
           responseMimeType: "application/json",
